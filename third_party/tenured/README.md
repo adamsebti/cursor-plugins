@@ -32,6 +32,7 @@ Tenured uses OAuth sign-in with dynamic client registration, so there is no clie
 | Area | What it does | Tools |
 | --- | --- | --- |
 | Lessons and playbooks | Search for practitioner lessons and retrieve cited lesson content | `find_lessons`, `get_lessons` |
+| Methods for whole jobs | Load Tenured's method for designing a web page or an app screen | `load_skill` |
 | Subject requests | Request coverage of a new subject | `request_subject` |
 | Account | Check the signed-in account status | `account_status` |
 
@@ -39,9 +40,9 @@ Tenured uses OAuth sign-in with dynamic client registration, so there is no clie
 
 | Skill | What it does |
 | --- | --- |
-| `tenured` | Tells the agent which tasks Tenured covers, how to search for a lesson and how to open one with its sources |
+| `tenured` | Tells the agent when Tenured helps, how to search for a lesson and how to open one with its sources |
 
-The skill is copied unchanged from Tenured's [tenured-plugin](https://github.com/adamsebti/tenured-plugin/tree/5bbf22765bda3f501c66e2378b01f4082d0c6f92/claude/skills/tenured) repo. It is instructions only, with no scripts or hooks, and it leaves routine code edits alone.
+The skill is copied unchanged from Tenured's [tenured-plugin](https://github.com/adamsebti/tenured-plugin/tree/147e7592acf826c84b7157ed5394f83f02e140c1/skills/tenured) repo. It is instructions only, with no scripts or hooks, and it leaves routine code edits alone.
 
 To try it, ask:
 

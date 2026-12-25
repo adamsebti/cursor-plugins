@@ -4,7 +4,7 @@ All notable changes to this plugin will be documented here.
 
 ## 1.1.0
 
-- Added the `tenured` skill, copied unchanged from `claude/skills/tenured/` in [adamsebti/tenured-plugin](https://github.com/adamsebti/tenured-plugin) at `5bbf227` (MIT). It tells agents which tasks Tenured covers and how to find and open a lesson.
+- Added the `tenured` skill, copied unchanged from `skills/tenured/` in [adamsebti/tenured-plugin](https://github.com/adamsebti/tenured-plugin) at `147e759` (MIT). It tells agents when Tenured helps and how to find and open a lesson.
 
 ## 1.0.0 (initial release)
 
